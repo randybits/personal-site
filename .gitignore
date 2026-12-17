@@ -1,0 +1,14 @@
+# Build outputs
+dist/
+
+# npm deps
+node_modules/
+
+# Env vars
+.env
+.env.*
+
+# OS / editor specific
+.DS_Store
+.idea/
+.vscode/
