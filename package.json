@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "rspack dev",
     "build": "rspack build",
-    "preview": "rspack preview",
+    "build:server": "rspack build --config rspack.server.config.mjs",
     "typecheck": "tsc  --noEmit"
   },
   "keywords": [],
