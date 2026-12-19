@@ -7,7 +7,7 @@ export default {
     mode: "production",
     target: "node",
 
-    entry: "./src/render.tsx",
+    entry: "./src/scripts/render.tsx",
 
     output: {
         path: `${process.cwd()}/dist/server`,

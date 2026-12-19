@@ -1,11 +1,18 @@
 import { StrictMode } from "react"
-import { hydrateRoot } from "react-dom/client"
+import { createRoot, hydrateRoot } from "react-dom/client"
 import Router from "./Router"
+
+import "../styles/global.css"
 
 const rootElement = document.getElementById("root")
 
 if (!rootElement) {
-    throw new Error("Root element not found")
+    throw new Error("Root element was not found")
 }
 
-hydrateRoot(rootElement, <StrictMode><Router /></StrictMode>)
+if (process.env.NODE_ENV === 'development') {
+    createRoot(rootElement).render(<StrictMode><Router /></StrictMode>)
+} else {
+    hydrateRoot( rootElement, <StrictMode><Router /></StrictMode>)
+}
+

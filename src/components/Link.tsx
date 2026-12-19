@@ -1,4 +1,4 @@
-import { useNavigate } from "./RouterContext"
+import { useNavigate } from "../app/RouterContext"
 import type { ReactNode } from "react"
 
 type NavigateProps = {

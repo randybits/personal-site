@@ -6,7 +6,19 @@ const isProduction = process.env.NODE_ENV == "production"
 export default {
     ...sharedConfig,
 
-    entry: "./src/main.tsx",
+    module: {
+        ...sharedConfig.module,
+        rules: [
+            ...(sharedConfig.module?.rules ?? []),
+            {
+                test: /\.css$/,
+                use: ["postcss-loader"],
+                type: "css",
+            },
+        ],
+    },
+
+    entry: "./src/app/main.tsx",
 
     output: {
         path: `${process.cwd()}/dist`,

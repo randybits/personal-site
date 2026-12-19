@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import { resolveRoute } from "./routes"
 import { RouterContext } from "./RouterContext"
+import RootLayout from "../components/RootLayout";
 
 export default function Router() {
     const [pathname, setPathname] = useState<string>(window.location.pathname)
@@ -28,7 +29,9 @@ export default function Router() {
     return (
         // routercontext's provider property
         <RouterContext.Provider value={navigate}>
-            <Component />
+            <RootLayout>
+                <Component />
+            </RootLayout>
         </RouterContext.Provider>
     )
 }

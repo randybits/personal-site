@@ -1,8 +1,9 @@
-import { resolveRoute, routes } from "./routes"
-import { RouterContext } from "./RouterContext"
+import { resolveRoute, routes } from "../app/routes"
+import { RouterContext } from "../app/RouterContext"
 
 import { renderToString } from "react-dom/server"
 import {mkdir, readFile, writeFile } from "node:fs/promises"
+import RootLayout from "../components/RootLayout";
 
 const original = await readFile("./dist/index.html", "utf-8")
 
@@ -12,7 +13,9 @@ for (const pathname of routes.keys()) {
     
     const html = renderToString(
         <RouterContext.Provider value={() => {}}>
-            <App />
+            <RootLayout>
+                <App />
+            </RootLayout>
         </RouterContext.Provider>
     )
 
