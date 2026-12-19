@@ -1,17 +1,8 @@
-# My personal site
+## My personal site
 
 Just the source of my simple personal site.
 
-# Setup
-1. Clone
-2. Install deps
+If you like my site and want use it as a template for yours, then you can find the setup instructions right [here](SETUP.md).
 
-```bash
-pn i --frozen-lockfile
-```
-
-3. Run in devMode
-
-```
-pn dev
-```
+LICENSE
+WTFPL. See [LICENSE](LICENSE).
