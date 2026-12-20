@@ -2,7 +2,7 @@
 
 Just the source of my simple personal site.
 
-Setup instructions => [here](SETUP.md).
+- [Setup instructions](SETUP.md).
 
 ### LICENSE
-Licensed WTFPL. See [LICENSE](LICENSE).
+Licensed under [WTFPL](LICENSE).
