@@ -5,8 +5,9 @@ import { renderToString } from "react-dom/server"
 import {mkdir, readFile, writeFile } from "node:fs/promises"
 import RootLayout from "../components/RootLayout";
 
-const original = await readFile("./dist/index.html", "utf-8")
+import NotFound from "../pages/NotFound"
 
+const original = await readFile("./dist/index.html", "utf-8")
 
 for (const pathname of routes.keys()) {
     const App = resolveRoute(pathname)
@@ -30,3 +31,20 @@ for (const pathname of routes.keys()) {
     
     await writeFile(`${outputDir}/index.html`, modified)
 }
+
+// Generate the root level 404.html seperately for cloudflare to serve a 
+// proper 404 page wtih http status code 404
+const notFoundHtml = renderToString(
+        <RouterContext.Provider value={() => {}}>
+            <RootLayout>
+                <NotFound />
+            </RootLayout>
+        </RouterContext.Provider>
+)
+
+const final404Html = original.replace(
+    '<div id="root"></div>',
+    `<div id="root">${notFoundHtml}</div>`
+)
+
+await writeFile("./dist/404.html", final404Html)
