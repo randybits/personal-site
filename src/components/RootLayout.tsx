@@ -1,5 +1,7 @@
 import type { ReactNode } from "react"
 import Link from "./Link";
+import { HeartFilled } from '@mingcute/react/core-filled';
+import { HeartRegular } from '@mingcute/react/core-regular';
 
 type RootLayoutProps = {
     children: ReactNode
@@ -35,8 +37,8 @@ export default function RootLayout({children}: RootLayoutProps) {
                 {children}
             </main>
 
-            <footer>
-                <p className="text-center text-sm">{`Copyright © ${new Date().getFullYear()}`}</p>
+            <footer className="relative bg-shadow py-6 before:absolute before:inset-y-0 before:left-[-50vw] before:right-[-50vw] before:-z-10 before:bg-shadow">
+                <p className="flex flex-row gap-1 items-center">made with <span className="hover:text-red"><HeartFilled size={18} color="currentColor" title="heart" /></span> by randy</p>
             </footer>
         </div>
     )

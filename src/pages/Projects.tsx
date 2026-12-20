@@ -1,7 +1,4 @@
-import { Github2Filled } from '@mingcute/react/core-filled';
-import { FolderCodeRegular } from '@mingcute/react/core-regular';
 import { FolderCodeFilled } from '@mingcute/react/core-filled';
-import { GithubRegular } from '@mingcute/react/core-regular';
 
 const projects = [
     { 
