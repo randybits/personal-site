@@ -8,7 +8,7 @@
     "dev": "rspack dev",
     "build": "rspack build",
     "build:server": "rspack build --config rspack.server.config.mjs",
-    "build:pages": "pn build && pn build:server && node dist/server/render.cjs",
+    "build:pages": "pnpm run build && pnpm run build:server && node dist/server/render.cjs",
     "typecheck": "tsc  --noEmit"
   },
   "keywords": [],
