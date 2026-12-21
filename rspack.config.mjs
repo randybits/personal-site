@@ -1,5 +1,5 @@
 import { rspack } from  "@rspack/core"
-import { sharedConfig } from "./build/shared.config.mjs"
+import { sharedConfig } from "./shared.config.mjs"
 
 const isProduction = process.env.NODE_ENV == "production"
 
