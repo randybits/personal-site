@@ -14,7 +14,7 @@ const navItems = [
 
 export default function RootLayout({children}: RootLayoutProps) {
     return (
-        <div className="flex flex-col p-10 max-md:px-5 gap-10 min-h-dvh cursor-default font-manrope">
+        <div className="flex flex-col p-10 max-md:p-5 gap-10 min-h-dvh cursor-default font-manrope">
             <header>
                 <div className="flex flex-col md:flex-row place-content-between border-b-3 border-gray/80 hover:border-white/80 border-dotted pb-5">
                     <div>
