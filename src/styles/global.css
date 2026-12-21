@@ -34,6 +34,7 @@
   src: url('../assets/fonts/manrope-v23-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+/* Custom color pallete */
 @theme {
     --color-black: #141415;
     --color-shadow: #1c1c24;
@@ -63,3 +64,8 @@
     --font-passero: "Passero One", sans-serif;
     --font-manrope: "manrope", sans-serif;
 }
+
+/* Reserve the scrollbar space for all pages */
+html {
+   scrollbar-gutter: stable;
+ }
