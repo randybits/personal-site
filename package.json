@@ -9,6 +9,7 @@
     "build": "rspack build",
     "build:server": "rspack build --config rspack.server.config.mjs",
     "build:pages": "pnpm run build && pnpm run build:server && node dist/server/render.cjs",
+    "preview": "pnpm run build:pages && sirv dist --port 3000",
     "typecheck": "tsc  --noEmit"
   },
   "keywords": [],
@@ -37,6 +38,7 @@
     "@types/react-dom": "^19.3.0",
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.2",
+    "sirv-cli": "^3.0.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
