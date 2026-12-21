@@ -6,9 +6,10 @@
   "main": "index.js",
   "scripts": {
     "dev": "rspack dev",
+    "dev:config": "node src/scripts/gen-dev-configs.mjs",
     "build": "rspack build",
     "build:server": "rspack build --config rspack.server.config.mjs",
-    "build:pages": "pnpm run build && pnpm run build:server && node dist/server/render.cjs",
+    "build:pages": "pnpm run build && pnpm run build:server && pnpm run dev:config && node dist/server/render.cjs",
     "preview": "pnpm run build:pages && sirv dist --port 3000",
     "typecheck": "tsc  --noEmit"
   },

@@ -1,5 +1,6 @@
 # Build outputs
 dist/
+.dev-workspace-id
 
 # npm deps
 node_modules/
