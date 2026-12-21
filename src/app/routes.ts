@@ -15,7 +15,11 @@ const routes = new Map<string, ComponentType>([
 ])
 
 function resolveRoute(pathname: string): ComponentType {
-    return routes.get(pathname) ?? NotFound
+    // remove the slashes at the end of the pathname
+    // or assign a slash if none matched (root page)
+    const normalizedPath = pathname.replace(/\/+$/, "") || "/"
+
+    return routes.get(normalizedPath) ?? NotFound
 }
 
 export { routes, resolveRoute }
