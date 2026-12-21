@@ -1,5 +1,5 @@
 import config from "./rspack.config.mjs"
-import { sharedConfig } from "./shared.config.mjs"
+import { sharedConfig } from "./rspack.shared.config.mjs"
 
 export default {
     ...sharedConfig,

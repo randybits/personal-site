@@ -1,5 +1,5 @@
 import { rspack } from  "@rspack/core"
-import { sharedConfig } from "./shared.config.mjs"
+import { sharedConfig } from "./rspack.shared.config.mjs"
 
 const isProduction = process.env.NODE_ENV == "production"
 
@@ -22,6 +22,7 @@ export default {
 
     output: {
         path: `${process.cwd()}/dist`,
+        publicPath: "/",
         filename: "assets/[name].[contenthash:8].js",
         clean: true,
     },
@@ -29,6 +30,7 @@ export default {
     plugins: [
         new rspack.HtmlRspackPlugin({
             template: "./index.html",
+            publicPath: "/",
         }),
     ],
 
